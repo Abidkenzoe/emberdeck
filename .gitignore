@@ -1,0 +1,17 @@
+# Secrets and signing material must never enter this repo
+.keys/
+keys/
+*.key
+*.pem
+*secret*
+*passphrase*
+*mnemonic*
+.env
+.env.*
+# Deploy staging and local scratch
+.stage/
+stage/
+*.tx
+*.signed
+/tmp/
+.DS_Store
