@@ -5,16 +5,16 @@ lives entirely in one Gno realm: anyone publishes a deck once, and every
 learner gets their own SM-2 schedule over those same cards. No copies,
 no account, no server, no coins to study.
 
-> Testnet deployment (Onyx, `onyx-1`): transaction included at height
-> 1824993, hash `tJb1rPZRyOKLPCUfmXF6828q+KkqM9FbV8vU4jYSoks=`, path
+> Testnet deployment (Onyx, `onyx-1`): **live and callable.**
+> Redeployed at height 1854116, hash
+> `H9FcSHP0/p5WJ876kY3DuFgnKARsu/0PhaGVPcntMoQ=`, GPAS passed
+> 2026-12-14T12:01:06Z, storage deposit 4,411,600 ugnot, path
 > `gno.land/r/g1z7pvegdn8h08n7ycpc5zvlq9eyq0ekdqnueny8/emberdeck`,
 > gnoweb: https://onyx.testnets.gno.land/r/g1z7pvegdn8h08n7ycpc5zvlq9eyq0ekdqnueny8/emberdeck
 >
-> **Status, stated plainly:** as of 13 Dec 2026 the package is deployed
-> but **not yet enabled**. Gnoweb says "Not Yet Enabled" and the GPAS
-> checker was degraded (last pass 2026-12-12T05:11:28Z), so the realm
-> cannot be called on testnet until activation. This README does not
-> claim a live, callable deployment. Mainnet has not been deployed.
+> A real deck is on it: "Bahasa basics", five cards and three reviews,
+> so the study queue and stats pages show live state. Demo video:
+> `demo/emberdeck-demo.mp4`. Mainnet has not been deployed yet.
 
 ## Why
 
